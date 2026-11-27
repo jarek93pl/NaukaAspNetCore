@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.30011.22
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12405.243 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "NaukaAspNetCore", "NaukaAspNetCore\NaukaAspNetCore.csproj", "{E743DE9C-6F59-435B-AE8F-41F5010F825D}"
 EndProject
@@ -96,6 +96,8 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "IdentityZNetCore", "IdentityZNetCore\IdentityZNetCore.csproj", "{94F0D99B-9C18-49BC-BEA5-25EA4FCBD42F}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApplicationModelExample", "ApplicationModelExample\ApplicationModelExample.csproj", "{11FDC007-9BD3-4B77-84BA-A5BCE3CEBDC9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TwoHost", "TwoHost\TwoHost.csproj", "{5E160EF2-1401-423A-8BA3-6F5AF9A62840}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -251,6 +253,10 @@ Global
 		{11FDC007-9BD3-4B77-84BA-A5BCE3CEBDC9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{11FDC007-9BD3-4B77-84BA-A5BCE3CEBDC9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{11FDC007-9BD3-4B77-84BA-A5BCE3CEBDC9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E160EF2-1401-423A-8BA3-6F5AF9A62840}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E160EF2-1401-423A-8BA3-6F5AF9A62840}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E160EF2-1401-423A-8BA3-6F5AF9A62840}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E160EF2-1401-423A-8BA3-6F5AF9A62840}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -288,6 +294,7 @@ Global
 		{A2F36463-10CD-488D-8D53-B449D124A818} = {7790F042-4B72-4741-B7CB-B0000AB63EBD}
 		{F9A5ACE0-F806-458A-BE1D-98AE807B28F5} = {7790F042-4B72-4741-B7CB-B0000AB63EBD}
 		{94F0D99B-9C18-49BC-BEA5-25EA4FCBD42F} = {095E9FDA-D645-4D2C-A21A-CDE4E8E7BBBC}
+		{5E160EF2-1401-423A-8BA3-6F5AF9A62840} = {5542BB6C-093B-45A1-9ACC-DB01243990F8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {9B46200D-393B-4596-8734-D88067013F27}

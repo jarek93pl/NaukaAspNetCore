@@ -1,0 +1,11 @@
+@TwoHost_HostAddress = http://localhost:5012
+
+GET {{TwoHost_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{TwoHost_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
