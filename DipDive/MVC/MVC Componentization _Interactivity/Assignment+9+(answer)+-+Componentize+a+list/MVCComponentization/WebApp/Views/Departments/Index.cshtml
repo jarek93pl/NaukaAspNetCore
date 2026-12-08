@@ -1,0 +1,32 @@
+﻿@model List<Department>
+
+@{
+    ViewBag.Title = "Departments";
+}
+
+@section title_section {
+    <h3>Departments</h3>
+}
+
+@if (Model is not null && Model.Count > 0)
+{
+    <table class="table table-striped">
+        <thread>
+            <tr>
+                <th>Name</th>
+                <th>Description</th>
+                <th></th>
+            </tr>
+        </thread>
+        <tbody>
+            @await Html.PartialAsync("_DepartmentList", Model)
+        </tbody>
+    </table>
+}
+
+<br />
+<a class="btn btn-primary" href='/departments/create'>Add</a>
+
+
+
+
